@@ -25,6 +25,8 @@ The game design document is a living document and should be treated as such and 
 
 The goal is to keep it short and readable to ensure ease of use for new contributors. Walls of texts should be limited to a minimum as they're hard to maintain and are generally not read by new contributors.
 
+For each designed feature create a new page in this wiki project explaining the design. 
+
 ## Contributing
 
 The backlog for the project can be found under github project view. To start a task move it to Doing and assign yourself to the task.
