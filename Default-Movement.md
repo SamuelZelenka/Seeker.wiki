@@ -7,6 +7,8 @@ Multipliers:
 * **Speed Multiplier** = 1x
 * **Sound Distance Multiplier** = 1x
 
+***
+
 ### Sprinting
 Sprinting should be done using Shift(Default) or B(Default) on gamepad(XBOX).
 
@@ -14,12 +16,16 @@ Multipliers:
 * **Speed Multiplier** = 1.8x
 * **Sound Distance** = 5x
 
+***
+
 ### Crouching
 Crouching is done by holding CTRL or X(Default) on gamepad(XBOX)
 
 Multipliers:
 * **Speed Multiplier** = 0.3x
 * **Sound Distance Multiplier** = 0.2x
+
+***
 
 ### Climbing
 
