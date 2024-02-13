@@ -1,5 +1,7 @@
 Create a input system compatible with keyboard + mouse and game pad support.
 
+***
+
 ### Sneaking
 Walking is the default state.
 
