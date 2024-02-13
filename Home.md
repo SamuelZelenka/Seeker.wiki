@@ -19,7 +19,9 @@ To get started clone the repository and launch it using Unity version: 2021.3.18
 
 ## Game Design Document
 
+The game design document is a living document and should be treated as such and should be added upon when needed. When a new features is designed it should be added there for reference during implementation. 
 
+The goal is to keep it short and readable to ensure ease of use for new contributors. Walls of texts should be limited to a minimum as they're hard to maintain and are generally not read by new contributors.
 
 ## Contributing
 
