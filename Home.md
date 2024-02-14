@@ -19,6 +19,8 @@ The structure of the project should be easy to maintain and easy to jump into an
 
 To get started clone the repository and launch it using Unity version: 2021.3.18f1
 
+To gain access to Milanote for the mood board ask for edit permission from Samuel.
+
 ## Game Design Document
 
 The game design document is a living document and should be treated as such and should be added upon when needed. When a new features is designed it should be added there for reference during implementation. 
