@@ -37,3 +37,5 @@ Explain what has been done and instructions on how to review it.
 Before merging a branch make sure that your branch is up to date with main without conflicts or errors.
 
 Bugs are reported the same way as tasks under the bugs panel. Working on a bug is done the same way as a feature task.
+
+New ideas are welcomed and should be written into the Wishlist panel on the board for granting and to not be forgotten during development.
