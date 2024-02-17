@@ -41,7 +41,3 @@ Using <Insert name of phantom power> the player is compressed into a shadow orb 
 * No collision tunneling allowed. Should stop at intersecting colliders
 * Cooldown: 5s
 * Max Distance: 7m
-
-...
-
-Using a predefined animation making the camera flip 360 degrees backwards...
