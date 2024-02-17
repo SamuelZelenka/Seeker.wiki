@@ -33,7 +33,9 @@ For each designed feature create a new page in this wiki project explaining the 
 
 The backlog for the project can be found under github project view. To start a task move it to Doing and assign yourself to the task.
 
-Create a branch with the name of the task and once the task has been completed do a Pull Request. 
+Smaller tasks can be pushed directly to main.
+
+If it's a larger task create a branch with the name of the task and once the task has been completed do a Pull Request. 
 Explain what has been done and instructions on how to review it.
 
 Before merging a branch make sure that your branch is up to date with main without conflicts or errors.
