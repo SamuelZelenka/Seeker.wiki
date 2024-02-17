@@ -3,7 +3,6 @@ The skill descriptions should ideally include lore, gameplay, and implementation
 Skill Design Example:
 # Skill Name
 
-***
 ### Gameplay
 
 This skill will allow the player to do flips...
@@ -22,9 +21,10 @@ The player character is very athletic and it makes sense that they can do flips.
 
 Using a predefined animation making the camera flip 360 degrees backwards...
 
+***
+
 # Phantom Stride
 
-***
 ### Gameplay
 
 This skill will allow the player to leap forward disregarding gravity. Reaching otherwise unreachable places.
